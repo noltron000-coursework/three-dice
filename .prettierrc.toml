@@ -1,13 +1,26 @@
+# Formatting
 useTabs = true
 tabWidth = 2
+printWidth = 90
 endOfLine = 'lf'
 
+# Semicolons & quotes
 semi = false
 singleQuote = true
 jsxSingleQuote = true
+quoteProps = 'consistent'
 
+# Trailing commas & parentheses
 trailingComma = 'all'
 arrowParens = 'always'
+bracketSpacing = false
+
+# JSX & HTML
 bracketSameLine = false
+singleAttributePerLine = true
 htmlWhitespaceSensitivity = 'ignore'
+
+# Embedded languages & prose
+embeddedLanguageFormatting = 'auto'
+proseWrap = 'preserve'
 
