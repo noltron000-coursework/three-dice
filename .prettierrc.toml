@@ -1,11 +1,12 @@
 useTabs = true
 tabWidth = 2
-endOfLine = "lf"
+endOfLine = 'lf'
 
 semi = false
 singleQuote = true
 jsxSingleQuote = true
 
-trailingComma = "all"
-arrowParens = "always"
+trailingComma = 'all'
+arrowParens = 'always'
 bracketSameLine = false
+htmlWhitespaceSensitivity = 'ignore'
