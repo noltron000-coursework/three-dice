@@ -2,10 +2,6 @@
 	"name": "three-dice",
 	"version": "0.0.0",
 	"description": "Generates 3D dice rolls",
-	"main": "./src/index.js",
-	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
-	},
 	"keywords": [
 		"3d",
 		"dice",
@@ -16,8 +12,8 @@
 		"cannon",
 		"cannon.js"
 	],
-	"author": "Nolan Kovacik",
 	"license": "MIT",
+	"homepage": "https://github.com/noltron000/three-dice#readme",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/noltron000/three-dice.git"
@@ -25,5 +21,13 @@
 	"bugs": {
 		"url": "https://github.com/noltron000/three-dice/issues"
 	},
-	"homepage": "https://github.com/noltron000/three-dice#readme"
+	"author": {
+		"name": "Nolan Kovacik",
+		"email": "noltron000@gmail.com",
+		"url": "https://nebuloid.dev/"
+	},
+	"main": "./src/index.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	}
 }
