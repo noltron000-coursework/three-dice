@@ -10,3 +10,4 @@ trailingComma = 'all'
 arrowParens = 'always'
 bracketSameLine = false
 htmlWhitespaceSensitivity = 'ignore'
+
